@@ -191,6 +191,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 
 ## 👩‍💻 Code with AI
 
+* **[Kolega Studio](https://kolega.studio)** - AI-powered automated software development and vibe coding platform. Transform ideas, designs, and plain language descriptions into fully functional software, mobile apps, websites, and web applications instantly—no syntax knowledge required.
 * **[GitHub Copilot](https://github.com/features/copilot)** - AI pair programmer that helps you write code faster
 * **[Codeium](https://codeium.com/)** - Free AI-powered code completion
 * **[Tabnine](https://www.tabnine.com/)** - AI code completion that works in your IDE
